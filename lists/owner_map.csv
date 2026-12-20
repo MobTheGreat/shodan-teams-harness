@@ -1,0 +1,4 @@
+cidr,owner
+198.51.100.0/24,Network operations (sample team)
+203.0.113.0/25,Web platform (sample team)
+192.0.2.20/32,Remote access team (sample team)

@@ -1,0 +1,896 @@
+{
+  "type": "AdaptiveCard",
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Container",
+      "bleed": true,
+      "backgroundImage": {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAABCAIAAAC+O+cgAAAAoUlEQVR4nGXCWQ6CQAwAUA+BO4IIyCoCsuNxEBGX+3+aZpLppH15C+3+0/ovuRQ7vCJbuGY3zYfcyjXeqSu4Z/Xqo5dv8iAW2CBv0GSP+UxacoZP6hTarJPOzvVFumKCz+QFeqwfT2QgRzhUhzBi43CKgyd5EX2ckB68sul5JDPZxbnagTe2cMbCfpCleMIVacGabY4D2com7tQG7Nm7MfwB/3q8jwWhnHoAAAAASUVORK5CYII=",
+        "fillMode": "Cover"
+      },
+      "items": [
+        {
+          "type": "ColumnSet",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "SHODAN",
+                  "size": "Small",
+                  "weight": "Bolder",
+                  "color": "Light"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "Exposure change alert",
+                  "weight": "Bolder",
+                  "size": "ExtraLarge",
+                  "wrap": true,
+                  "spacing": "None",
+                  "color": "Light"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "Dec 16, 06:00 UTC \u00b7 3 IPs changed \u00b7 1 port change \u00b7 1 CVE change \u00b7 1 return",
+                  "spacing": "None",
+                  "wrap": true,
+                  "color": "Light",
+                  "size": "Small"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "Badge",
+                  "text": "High",
+                  "size": "ExtraLarge",
+                  "shape": "Rounded",
+                  "appearance": "Filled",
+                  "style": "Attention",
+                  "horizontalAlignment": "Right",
+                  "fallback": {
+                    "type": "TextBlock",
+                    "text": "High",
+                    "weight": "Bolder",
+                    "horizontalAlignment": "Right"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "spacing": "Medium",
+      "roundedCorners": true,
+      "showBorder": true,
+      "style": "attention",
+      "items": [
+        {
+          "type": "ColumnSet",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "Globe",
+                  "color": "Attention",
+                  "size": "Large",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "203.0.113.8",
+                  "fontType": "Monospace",
+                  "weight": "Bolder",
+                  "size": "Large",
+                  "wrap": true
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "api.example.com \u00b7 Host change",
+                  "spacing": "None",
+                  "isSubtle": true,
+                  "size": "Small",
+                  "wrap": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "items": [
+                {
+                  "type": "Badge",
+                  "text": "High",
+                  "size": "Large",
+                  "shape": "Rounded",
+                  "appearance": "Filled",
+                  "style": "Attention",
+                  "horizontalAlignment": "Right",
+                  "fallback": {
+                    "type": "TextBlock",
+                    "text": "High",
+                    "weight": "Bolder",
+                    "horizontalAlignment": "Right"
+                  }
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "New",
+                  "size": "Small",
+                  "isSubtle": true,
+                  "spacing": "Small",
+                  "horizontalAlignment": "Right"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "20px",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "ArrowSync",
+                  "color": "Default",
+                  "size": "xSmall",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "74px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Changed",
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "New CVEs listed: 2",
+                  "size": "Small",
+                  "wrap": true,
+                  "weight": "Bolder"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "20px",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "PlugConnected",
+                  "color": "Default",
+                  "size": "xSmall",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "74px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Open now",
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "443 HTTPS, 8080 HTTP \u00b7 2 CVEs listed",
+                  "size": "Small",
+                  "wrap": true,
+                  "fontType": "Monospace"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "20px",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "Lightbulb",
+                  "color": "Default",
+                  "size": "xSmall",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "74px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Next step",
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Confirm the site is known and has an owner on record.",
+                  "size": "Small",
+                  "wrap": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "20px",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "Person",
+                  "color": "Default",
+                  "size": "xSmall",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "74px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Owner",
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Web platform (sample team)",
+                  "size": "Small",
+                  "wrap": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ActionSet",
+          "spacing": "Small",
+          "actions": [
+            {
+              "type": "Action.OpenUrl",
+              "title": "Open finding",
+              "url": "https://tracker.example.com/finding/1"
+            },
+            {
+              "type": "Action.OpenUrl",
+              "title": "View on Shodan",
+              "url": "https://www.example.com/host/203.0.113.8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "spacing": "Medium",
+      "roundedCorners": true,
+      "showBorder": true,
+      "style": "emphasis",
+      "items": [
+        {
+          "type": "ColumnSet",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "Globe",
+                  "color": "Warning",
+                  "size": "Large",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "198.51.100.15",
+                  "fontType": "Monospace",
+                  "weight": "Bolder",
+                  "size": "Large",
+                  "wrap": true
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "old-portal.example.com \u00b7 Edge list",
+                  "spacing": "None",
+                  "isSubtle": true,
+                  "size": "Small",
+                  "wrap": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "items": [
+                {
+                  "type": "Badge",
+                  "text": "Medium",
+                  "size": "Large",
+                  "shape": "Rounded",
+                  "appearance": "Filled",
+                  "style": "Warning",
+                  "horizontalAlignment": "Right",
+                  "fallback": {
+                    "type": "TextBlock",
+                    "text": "Medium",
+                    "weight": "Bolder",
+                    "horizontalAlignment": "Right"
+                  }
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "New",
+                  "size": "Small",
+                  "isSubtle": true,
+                  "spacing": "Small",
+                  "horizontalAlignment": "Right"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "20px",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "ArrowSync",
+                  "color": "Default",
+                  "size": "xSmall",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "74px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Changed",
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Came back after 45.0 h",
+                  "size": "Small",
+                  "wrap": true,
+                  "weight": "Bolder"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "20px",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "PlugConnected",
+                  "color": "Default",
+                  "size": "xSmall",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "74px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Open now",
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "443 HTTPS",
+                  "size": "Small",
+                  "wrap": true,
+                  "fontType": "Monospace"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "20px",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "Lightbulb",
+                  "color": "Default",
+                  "size": "xSmall",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "74px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Next step",
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Confirm the site is known and has an owner on record.",
+                  "size": "Small",
+                  "wrap": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "20px",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "Person",
+                  "color": "Default",
+                  "size": "xSmall",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "74px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Owner",
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Network operations (sample team)",
+                  "size": "Small",
+                  "wrap": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ActionSet",
+          "spacing": "Small",
+          "actions": [
+            {
+              "type": "Action.OpenUrl",
+              "title": "Open finding",
+              "url": "https://tracker.example.com/finding/2"
+            },
+            {
+              "type": "Action.OpenUrl",
+              "title": "View on Shodan",
+              "url": "https://www.example.com/host/198.51.100.15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "spacing": "Medium",
+      "roundedCorners": true,
+      "showBorder": true,
+      "style": "emphasis",
+      "items": [
+        {
+          "type": "ColumnSet",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "Globe",
+                  "color": "Default",
+                  "size": "Large",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "203.0.113.30",
+                  "fontType": "Monospace",
+                  "weight": "Bolder",
+                  "size": "Large",
+                  "wrap": true
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "docs.example.com \u00b7 Host change",
+                  "spacing": "None",
+                  "isSubtle": true,
+                  "size": "Small",
+                  "wrap": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "items": [
+                {
+                  "type": "Badge",
+                  "text": "Low",
+                  "size": "Large",
+                  "shape": "Rounded",
+                  "appearance": "Filled",
+                  "style": "Subtle",
+                  "horizontalAlignment": "Right",
+                  "fallback": {
+                    "type": "TextBlock",
+                    "text": "Low",
+                    "weight": "Bolder",
+                    "horizontalAlignment": "Right"
+                  }
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "New",
+                  "size": "Small",
+                  "isSubtle": true,
+                  "spacing": "Small",
+                  "horizontalAlignment": "Right"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "20px",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "ArrowSync",
+                  "color": "Default",
+                  "size": "xSmall",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "74px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Changed",
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Port opened: 8443 HTTPS",
+                  "size": "Small",
+                  "wrap": true,
+                  "weight": "Bolder"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "20px",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "PlugConnected",
+                  "color": "Default",
+                  "size": "xSmall",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "74px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Open now",
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "443 HTTPS, 8443 HTTPS",
+                  "size": "Small",
+                  "wrap": true,
+                  "fontType": "Monospace"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "20px",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "Lightbulb",
+                  "color": "Default",
+                  "size": "xSmall",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "74px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Next step",
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "A second HTTPS port on a known web server. No action unless the site owner did not plan it.",
+                  "size": "Small",
+                  "wrap": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ColumnSet",
+          "spacing": "Small",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "20px",
+              "items": [
+                {
+                  "type": "Icon",
+                  "name": "Person",
+                  "color": "Default",
+                  "size": "xSmall",
+                  "style": "Regular",
+                  "fallback": "drop"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "74px",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Owner",
+                  "size": "Small",
+                  "isSubtle": true
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "Web platform (sample team)",
+                  "size": "Small",
+                  "wrap": true
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "ActionSet",
+          "spacing": "Small",
+          "actions": [
+            {
+              "type": "Action.OpenUrl",
+              "title": "Open finding",
+              "url": "https://tracker.example.com/finding/3"
+            },
+            {
+              "type": "Action.OpenUrl",
+              "title": "View on Shodan",
+              "url": "https://www.example.com/host/203.0.113.30"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

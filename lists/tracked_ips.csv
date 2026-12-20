@@ -1,0 +1,4 @@
+ip,label,reason,added_by,added_on
+192.0.2.20,VPN gateway (sample),Not covered by any monitor alert,analyst,2026-12-01
+192.0.2.21,Partner portal (sample),Hosted outside the main ranges,analyst,2026-12-01
+192.0.2.22,Time server (sample),Added after a review,analyst,2026-12-03

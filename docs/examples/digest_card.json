@@ -1,0 +1,593 @@
+{
+  "type": "AdaptiveCard",
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "Container",
+      "bleed": true,
+      "backgroundImage": {
+        "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAQAAAAABCAIAAAC+O+cgAAAAoUlEQVR4nGXCWQ6CQAwAUA+BO4IIyCoCsuNxEBGX+3+aZpLppH15C+3+0/ovuRQ7vCJbuGY3zYfcyjXeqSu4Z/Xqo5dv8iAW2CBv0GSP+UxacoZP6hTarJPOzvVFumKCz+QFeqwfT2QgRzhUhzBi43CKgyd5EX2ckB68sul5JDPZxbnagTe2cMbCfpCleMIVacGabY4D2com7tQG7Nm7MfwB/3q8jwWhnHoAAAAASUVORK5CYII=",
+        "fillMode": "Cover"
+      },
+      "items": [
+        {
+          "type": "ColumnSet",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "SHODAN",
+                  "size": "Small",
+                  "weight": "Bolder",
+                  "color": "Light"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "Daily exposure digest",
+                  "weight": "Bolder",
+                  "size": "ExtraLarge",
+                  "wrap": true,
+                  "spacing": "None",
+                  "color": "Light"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "Wednesday, Dec 16 \u00b7 9 open findings",
+                  "spacing": "None",
+                  "wrap": true,
+                  "color": "Light",
+                  "size": "Small"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "Badge",
+                  "text": "4 High",
+                  "size": "ExtraLarge",
+                  "shape": "Rounded",
+                  "appearance": "Filled",
+                  "style": "Attention",
+                  "horizontalAlignment": "Right",
+                  "fallback": {
+                    "type": "TextBlock",
+                    "text": "4 High",
+                    "weight": "Bolder",
+                    "horizontalAlignment": "Right"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "4 high-severity findings need attention. In the last 24 hours: 3 port changes \u00b7 1 CVE change \u00b7 1 certificate change \u00b7 1 return.",
+      "wrap": true,
+      "spacing": "Medium"
+    },
+    {
+      "type": "ColumnSet",
+      "spacing": "Large",
+      "columns": [
+        {
+          "type": "Column",
+          "width": "stretch",
+          "style": "emphasis",
+          "roundedCorners": true,
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "High",
+              "size": "Small",
+              "isSubtle": true,
+              "wrap": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "4",
+              "size": "ExtraLarge",
+              "weight": "Bolder",
+              "spacing": "None",
+              "color": "Attention",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "stretch",
+          "style": "emphasis",
+          "roundedCorners": true,
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "Medium",
+              "size": "Small",
+              "isSubtle": true,
+              "wrap": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "3",
+              "size": "ExtraLarge",
+              "weight": "Bolder",
+              "spacing": "None",
+              "color": "Warning",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "stretch",
+          "style": "emphasis",
+          "roundedCorners": true,
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "Low",
+              "size": "Small",
+              "isSubtle": true,
+              "wrap": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "2",
+              "size": "ExtraLarge",
+              "weight": "Bolder",
+              "spacing": "None",
+              "color": "Default",
+              "wrap": true
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "stretch",
+          "style": "emphasis",
+          "roundedCorners": true,
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "No owner",
+              "size": "Small",
+              "isSubtle": true,
+              "wrap": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "1",
+              "size": "ExtraLarge",
+              "weight": "Bolder",
+              "spacing": "None",
+              "color": "Default",
+              "wrap": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "ColumnSet",
+      "spacing": "Medium",
+      "columns": [
+        {
+          "type": "Column",
+          "width": "auto",
+          "items": [
+            {
+              "type": "Icon",
+              "name": "Globe",
+              "color": "Default",
+              "size": "Small",
+              "style": "Regular",
+              "fallback": "drop"
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "stretch",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "What is exposed",
+              "weight": "Bolder",
+              "wrap": true
+            },
+            {
+              "type": "TextBlock",
+              "text": "Remote access 2 \u00b7 Device management 1 \u00b7 VPN 1 \u00b7 Web 5",
+              "isSubtle": true,
+              "spacing": "None",
+              "wrap": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "Needs attention first",
+      "weight": "Bolder",
+      "size": "Medium",
+      "spacing": "Large"
+    },
+    {
+      "type": "Container",
+      "spacing": "Small",
+      "style": "emphasis",
+      "roundedCorners": true,
+      "selectAction": {
+        "type": "Action.OpenUrl",
+        "tooltip": "Open this finding",
+        "url": "https://tracker.example.com/finding/1"
+      },
+      "items": [
+        {
+          "type": "ColumnSet",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "198.51.100.11",
+                  "wrap": true,
+                  "size": "Medium",
+                  "weight": "Bolder",
+                  "fontType": "Monospace"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "Remote access open \u00b7 22 SSH",
+                  "wrap": true,
+                  "spacing": "None"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "files.example.com \u00b7 Network operations (sample team)",
+                  "wrap": true,
+                  "spacing": "None",
+                  "isSubtle": true,
+                  "size": "Small"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "Badge",
+                  "text": "High",
+                  "size": "Large",
+                  "shape": "Rounded",
+                  "appearance": "Filled",
+                  "style": "Attention",
+                  "horizontalAlignment": "Right",
+                  "fallback": {
+                    "type": "TextBlock",
+                    "text": "High",
+                    "weight": "Bolder",
+                    "horizontalAlignment": "Right"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "spacing": "Small",
+      "style": "emphasis",
+      "roundedCorners": true,
+      "selectAction": {
+        "type": "Action.OpenUrl",
+        "tooltip": "Open this finding",
+        "url": "https://tracker.example.com/finding/2"
+      },
+      "items": [
+        {
+          "type": "ColumnSet",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "198.51.100.13",
+                  "wrap": true,
+                  "size": "Medium",
+                  "weight": "Bolder",
+                  "fontType": "Monospace"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "Device management exposed \u00b7 161 SNMP",
+                  "wrap": true,
+                  "spacing": "None"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "status.example.net \u00b7 Network operations (sample team)",
+                  "wrap": true,
+                  "spacing": "None",
+                  "isSubtle": true,
+                  "size": "Small"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "Badge",
+                  "text": "High",
+                  "size": "Large",
+                  "shape": "Rounded",
+                  "appearance": "Filled",
+                  "style": "Attention",
+                  "horizontalAlignment": "Right",
+                  "fallback": {
+                    "type": "TextBlock",
+                    "text": "High",
+                    "weight": "Bolder",
+                    "horizontalAlignment": "Right"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "spacing": "Small",
+      "style": "emphasis",
+      "roundedCorners": true,
+      "selectAction": {
+        "type": "Action.OpenUrl",
+        "tooltip": "Open this finding",
+        "url": "https://tracker.example.com/finding/3"
+      },
+      "items": [
+        {
+          "type": "ColumnSet",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "203.0.113.77",
+                  "wrap": true,
+                  "size": "Medium",
+                  "weight": "Bolder",
+                  "fontType": "Monospace"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "Remote access open \u00b7 3389 RDP",
+                  "wrap": true,
+                  "spacing": "None"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "lab7.example.com \u00b7 Web platform (sample team)",
+                  "wrap": true,
+                  "spacing": "None",
+                  "isSubtle": true,
+                  "size": "Small"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "Badge",
+                  "text": "High",
+                  "size": "Large",
+                  "shape": "Rounded",
+                  "appearance": "Filled",
+                  "style": "Attention",
+                  "horizontalAlignment": "Right",
+                  "fallback": {
+                    "type": "TextBlock",
+                    "text": "High",
+                    "weight": "Bolder",
+                    "horizontalAlignment": "Right"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "spacing": "Small",
+      "style": "emphasis",
+      "roundedCorners": true,
+      "selectAction": {
+        "type": "Action.OpenUrl",
+        "tooltip": "Open this finding",
+        "url": "https://tracker.example.com/finding/4"
+      },
+      "items": [
+        {
+          "type": "ColumnSet",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "203.0.113.8",
+                  "wrap": true,
+                  "size": "Medium",
+                  "weight": "Bolder",
+                  "fontType": "Monospace"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "Public web server \u00b7 443 HTTPS \u00b7 8080 HTTP \u00b7 2 CVEs",
+                  "wrap": true,
+                  "spacing": "None"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "api.example.com \u00b7 Web platform (sample team)",
+                  "wrap": true,
+                  "spacing": "None",
+                  "isSubtle": true,
+                  "size": "Small"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "Badge",
+                  "text": "High",
+                  "size": "Large",
+                  "shape": "Rounded",
+                  "appearance": "Filled",
+                  "style": "Attention",
+                  "horizontalAlignment": "Right",
+                  "fallback": {
+                    "type": "TextBlock",
+                    "text": "High",
+                    "weight": "Bolder",
+                    "horizontalAlignment": "Right"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Container",
+      "spacing": "Small",
+      "style": "emphasis",
+      "roundedCorners": true,
+      "selectAction": {
+        "type": "Action.OpenUrl",
+        "tooltip": "Open this finding",
+        "url": "https://tracker.example.com/finding/5"
+      },
+      "items": [
+        {
+          "type": "ColumnSet",
+          "columns": [
+            {
+              "type": "Column",
+              "width": "stretch",
+              "items": [
+                {
+                  "type": "TextBlock",
+                  "text": "198.51.100.12",
+                  "wrap": true,
+                  "size": "Medium",
+                  "weight": "Bolder",
+                  "fontType": "Monospace"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "VPN endpoint \u00b7 443 HTTPS \u00b7 500 IKE \u00b7 4500 IPsec \u00b7 5060 SIP",
+                  "wrap": true,
+                  "spacing": "None"
+                },
+                {
+                  "type": "TextBlock",
+                  "text": "vpn2.example.com \u00b7 Network operations (sample team)",
+                  "wrap": true,
+                  "spacing": "None",
+                  "isSubtle": true,
+                  "size": "Small"
+                }
+              ]
+            },
+            {
+              "type": "Column",
+              "width": "auto",
+              "verticalContentAlignment": "Center",
+              "items": [
+                {
+                  "type": "Badge",
+                  "text": "Medium",
+                  "size": "Large",
+                  "shape": "Rounded",
+                  "appearance": "Filled",
+                  "style": "Warning",
+                  "horizontalAlignment": "Right",
+                  "fallback": {
+                    "type": "TextBlock",
+                    "text": "Medium",
+                    "weight": "Bolder",
+                    "horizontalAlignment": "Right"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "4 more in the tracker.",
+      "wrap": true,
+      "spacing": "Medium"
+    },
+    {
+      "type": "TextBlock",
+      "text": "Tracking 15 addresses. 7 snapshot runs in this sample.",
+      "isSubtle": true,
+      "size": "Small",
+      "wrap": true,
+      "spacing": "Small"
+    },
+    {
+      "type": "ActionSet",
+      "actions": [
+        {
+          "type": "Action.OpenUrl",
+          "title": "Open tracker",
+          "iconUrl": "icon:Open",
+          "url": "https://tracker.example.com/finding/"
+        }
+      ]
+    }
+  ]
+}
