@@ -2,7 +2,7 @@
 
 Tracks an organization's internet-facing IP addresses through Shodan, records what changes, and posts readable change alerts and a daily digest to a Teams channel.
 
-> This is a cleaned demonstration version of the project. Product and vendor names have been generalized. All data, names, IP addresses, and threat information shown here are randomly generated. Nothing in this repository comes from a real organization, environment, or intelligence source.
+> This is a cleaned demonstration version of the project. Employer and customer names have been removed. All data, names, IP addresses, and threat information shown here are randomly generated. Nothing in this repository comes from a real organization, environment, or intelligence source.
 
 ## Summary
 
@@ -22,7 +22,7 @@ Working.
 - This repository holds the local Python engine, the finding rules, the card layout and a demo that runs on sample data.
 - **Not included:** the flow definitions and list setup scripts. They hold environment details.
 - **Written for this public copy:** `harness/findings.py`, `harness/cards.py` and everything in `demo/`. In the live version this logic runs inside the flows. Here it is plain Python so it can run without an account.
-- **Built but not turned on:** owner lookup from asset inventories. A data policy in the environment did not allow those connections next to the list connection. Owners come from a range-to-team map instead.
+- **Built but not turned on:** owner lookup from asset inventories. Those connections were not available. Owners come from a range-to-team map instead.
 - **Proposed, not built:** collapsing the lower-severity groups in the tracker view, and a redesign of the single-finding form.
 
 ## The initial ask
@@ -120,7 +120,7 @@ Sample data only. These are the output of the demo, drawn by the local preview. 
 
 ![Change log](screenshots/04-change-log.png)
 
-> This is a cleaned demonstration version of the project. Product and vendor names have been generalized. All data, names, IP addresses, and threat information shown here are randomly generated. Nothing in this repository comes from a real organization, environment, or intelligence source.
+> This is a cleaned demonstration version of the project. Employer and customer names have been removed. All data, names, IP addresses, and threat information shown here are randomly generated. Nothing in this repository comes from a real organization, environment, or intelligence source.
 
 ## How to run it with the sample data
 
